@@ -1,0 +1,5 @@
+{
+  "runtime": "edge",
+  "name": "openai-search",
+  "region": "iad1"
+}

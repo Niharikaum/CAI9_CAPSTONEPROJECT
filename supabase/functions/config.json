@@ -1,0 +1,24 @@
+{
+  "projects": {
+    "default": {
+      "functions": {
+        "nearby-stations": {
+          "memory": 256,
+          "runtime": "edge",
+          "environment": {
+            "SUPABASE_URL": "",
+            "SUPABASE_SERVICE_ROLE_KEY": ""
+          }
+        },
+        "geocode": {
+          "memory": 256,
+          "runtime": "edge",
+          "environment": {
+            "SUPABASE_URL": "",
+            "SUPABASE_SERVICE_ROLE_KEY": ""
+          }
+        }
+      }
+    }
+  }
+}
